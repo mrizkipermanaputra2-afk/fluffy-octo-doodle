@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VIO MONYETT — Purple Pixel World</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars" aria-hidden="true"></div>
+
+<!-- TAHAP 1: WELCOME -->
+<section class="scr on" id="s1">
+  <div id="deco" aria-hidden="true"></div>
+  <div class="center">
+    <h1 class="t1">WELCOME TO<br>PURPLE WORLD</h1>
+    <button class="pbtn big glow" id="play" type="button">▶ PLAY</button>
+  </div>
+</section>
+
+<!-- TAHAP 2: MENU -->
+<section class="scr" id="s2">
+  <div class="center">
+    <h2 class="t2">SELECT MENU</h2>
+    <div class="menu">
+      <button class="card" type="button" data-k="surprise"><i data-ic="gift"></i><span>Open Surprise</span></button>
+      <button class="card" type="button" data-k="message"><i data-ic="mail"></i><span>Special Message</span></button>
+      <button class="card" type="button" data-k="gallery"><i data-ic="cam"></i><span>Memory Gallery</span></button>
+      <button class="card" type="button" data-k="secret"><i data-ic="pad"></i><span>Secret Level</span></button>
+    </div>
+    <button class="pbtn" type="button" data-back="s1">◀ BACK</button>
+  </div>
+</section>
+
+<!-- TAHAP 3: VIO MONYETT -->
+<section class="scr" id="s3">
+  <div id="rain" aria-hidden="true"></div>
+  <div class="center">
+    <figure class="frame"><img src="images/photo.jpg" alt="Foto Vio Monyett"></figure>
+    <h2 class="big-title" id="title" aria-label="VIO MONYETT">VIO MONYETT</h2>
+    <!-- GANTI PESAN TAMBAHAN DI BAWAH INI -->
+    <p class="extra" id="extra">jangan terlalu kangenin aku, ku tau kok aku mirip Jefri nichol</p>
+    <button class="pbtn" type="button" data-back="s2">◀ BACK</button>
+  </div>
+</section>
+
+<!-- Kontrol musik (muncul setelah PLAY) -->
+<div class="music" id="music" hidden>
+  <i data-ic="note"></i>
+  <div class="eq" aria-hidden="true"><b></b><b></b><b></b><b></b></div>
+  <button class="pbtn sm" id="mbtn" type="button" aria-label="Putar atau jeda musik">PLAY</button>
+</div>
+<audio id="aud" src="music/song.mp3" loop preload="auto"></audio>
+<audio id="aud2" src="music/surprise.mp3" loop preload="auto"></audio>
+
+<!-- Panel menu -->
+<div class="panel" id="panel" hidden role="dialog" aria-modal="true" aria-labelledby="pt">
+  <div class="box">
+    <h3 id="pt"></h3>
+    <div id="pb"></div>
+    <button class="pbtn" type="button" id="pc">CLOSE</button>
+  </div>
+</div>
+<template id="t-message">
+  <!-- GANTI ISI PESAN SPESIAL DI SINI -->
+  <p>ibarat langit dan tanah, air dan api, angin dan debu, prabowo dan Anis, kau tetap lah menjadi monyet kesayangan ku.</p>
+</template>
+
+<div id="wipe" aria-hidden="true"></div>
+<script src="script.js"></script>
+</body>
+</html>
